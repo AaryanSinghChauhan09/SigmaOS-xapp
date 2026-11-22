@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-xapp Component Wiki
+# SigmaOS-xapp Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-xapp provides XApp shared library (GTK widgets & helpers) for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-xapp provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-xapp Abstraction
-- Fail-Fast on SigmaOS-xapp Initialization Errors
-- Deterministic SigmaOS-xapp Setup
-- Clear Abstraction Over SigmaOS-xapp APIs
-- Composition over Inheritance for SigmaOS-xapp extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-xapp Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-xapp Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-xapp Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-xapp APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-xapp extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-xapp follows a SigmaOS-xapp pattern:
+SigmaOS-xapp follows a SigmaOS-xapp pattern:
 - **SigmaOS-xapp Core**: Provides SigmaOS-xapp support, SigmaOS-xapp management, and SigmaOS-xapp tracking
 - **Management**: Supports SigmaOS-xapp management, SigmaOS-xapp configuration, and SigmaOS-xapp lifecycle
 - **Tracking**: Supports SigmaOS-xapp status, SigmaOS-xapp tracking, and SigmaOS-xapp lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-xapp follows a SigmaOS-xapp pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-xapp by given configuration
--  - Register a SigmaOS-xapp by given name
--  - Get SigmaOS-xapp status and SigmaOS-xapp availability
--  - Track SigmaOS-xapp management and SigmaOS-xapp tracking
+- Manage a SigmaOS-xapp by given configuration
+- Register a SigmaOS-xapp by given name
+- Get SigmaOS-xapp status and SigmaOS-xapp availability
+- Track SigmaOS-xapp management and SigmaOS-xapp tracking
 - Error types for SigmaOS-xapp failure scenarios or unsupported SigmaOS-xapp types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-xapp init, SigmaOS-xapp management)
 3. **Assert**: Verify the expected SigmaOS-xapp results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-xapp initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-xapp failure scenarios
 - Unit tests provided for SigmaOS-xapp management and configuration
