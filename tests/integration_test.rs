@@ -1,45 +1,14 @@
-use sigmaos_xapp::Component;
+// Integration test for SigmaOS-xapp
+use sigmaos_xapp::AppDefaults;
 
 #[test]
-fn test_component_lifecycle_aaa() {
+fn defaults_persist_across_instances_aaa() {
     // Arrange
-    let mut c = Component::new();
-    assert!(!c.is_ready());
-    // Act
-    c.init().unwrap();
+    let mut d = AppDefaults::new();
+    d.set("editor", "theme", "dark").unwrap();
+    // Act — serialize and reload
+    let text = d.to_json().unwrap();
+    let back = AppDefaults::from_json(&text).unwrap();
     // Assert
-    assert!(c.is_ready());
-}
-
-#[test]
-fn test_run_requires_init_aaa() {
-    // Arrange
-    let c = Component::new();
-    // Act
-    let res = c.run();
-    // Assert
-    assert!(res.is_err());
-}
-
-#[test]
-fn test_run_after_init_aaa() {
-    // Arrange
-    let mut c = Component::new();
-    c.init().unwrap();
-    // Act
-    let res = c.run();
-    // Assert
-    assert!(res.is_ok());
-}
-
-#[test]
-fn test_reset_then_run_fails_aaa() {
-    // Arrange
-    let mut c = Component::new();
-    c.init().unwrap();
-    c.reset();
-    // Act
-    let res = c.run();
-    // Assert
-    assert!(res.is_err());
+    assert_eq!(back.get("editor", "theme"), Some("dark"));
 }
