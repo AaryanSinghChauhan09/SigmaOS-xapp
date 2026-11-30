@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-xapp — per-application defaults store (settings keyed by app id).
 #![forbid(unsafe_code)]
 
