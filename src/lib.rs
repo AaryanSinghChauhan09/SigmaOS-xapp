@@ -34,7 +34,12 @@ impl AppDefaults {
     }
 
     /// Set a default; returns the previous value if any.
-    pub fn set(&mut self, app: &str, key: &str, value: &str) -> Result<Option<String>, DefaultsError> {
+    pub fn set(
+        &mut self,
+        app: &str,
+        key: &str,
+        value: &str,
+    ) -> Result<Option<String>, DefaultsError> {
         if key.trim().is_empty() {
             return Err(DefaultsError::EmptyKey);
         }
@@ -110,7 +115,10 @@ mod tests {
 
     #[test]
     fn test_empty_key_rejected_aaa() {
-        assert_eq!(AppDefaults::new().set("a", "  ", "v").unwrap_err(), DefaultsError::EmptyKey);
+        assert_eq!(
+            AppDefaults::new().set("a", "  ", "v").unwrap_err(),
+            DefaultsError::EmptyKey
+        );
     }
 
     #[test]

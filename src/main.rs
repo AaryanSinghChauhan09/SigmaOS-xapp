@@ -13,7 +13,9 @@ fn state_path() -> PathBuf {
     let base = env::var_os("XDG_STATE_HOME")
         .map(PathBuf::from)
         .unwrap_or_else(|| {
-            let mut p = env::var_os("HOME").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("/tmp"));
+            let mut p = env::var_os("HOME")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| PathBuf::from("/tmp"));
             p.push(".local/state");
             p
         });
@@ -66,7 +68,8 @@ fn main() {
                     return Err("usage: sigmaos-xapp set <app> <key> <value>".into());
                 }
                 let mut d = load();
-                d.set(&args[1], &args[2], &args[3]).map_err(|e| e.to_string())?;
+                d.set(&args[1], &args[2], &args[3])
+                    .map_err(|e| e.to_string())?;
                 save(&d)?;
                 println!("set {}={}", args[2], args[3]);
             }
