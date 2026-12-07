@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-xapp"
 tier = 3
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "XApp shared library (GTK widgets & helpers)"
 upstream = ["https://github.com/linuxmint/xapp"]
