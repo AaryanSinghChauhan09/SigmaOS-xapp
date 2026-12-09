@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-SigmaOS-xapp
+# AGENTS.md — SigmaOS-xapp
 
 Machine-readable rules for AI agents working in this repository.
 
