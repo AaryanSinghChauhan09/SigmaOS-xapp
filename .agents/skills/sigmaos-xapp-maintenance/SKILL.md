@@ -1,6 +1,6 @@
 ---
 name: sigmaos-xapp-maintenance
-description: Maintain SigmaOS-xapp (system): XApp shared library (GTK widgets & helpers)
+description: "Maintain SigmaOS-xapp (system): XApp shared library (GTK widgets & helpers)"
 ---
 
 # SigmaOS-xapp Maintenance & Parity Skill
