@@ -4,7 +4,7 @@ XApp shared library (GTK widgets & helpers)
 
 ## Component contract
 
-- **Provides:** xapp-foundation-library, common-desktop-widgets, app-status-icon
+- **Provides:** `xapp-foundation-library`, `common-desktop-widgets`, `app-status-icon`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
