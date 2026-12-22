@@ -3,7 +3,7 @@ name = "SigmaOS-xapp"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigmaos_xapp component"
+description = "XApp shared library (GTK widgets & helpers)"
 
 [lib]
 name = "sigmaos_xapp"
